@@ -1,0 +1,23 @@
+# Raw GEO data
+GSE244679_RAW.tar
+psoriasis_data/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# System files
+.DS_Store
+
+# CoCalc terminal files
+*.term
+
+# Local planning and temporary files
+DUE_DATE.txt
+empty
+Final project plan Yuxiao Liang.docx
+Final project plan Yuxiao Liang.md
