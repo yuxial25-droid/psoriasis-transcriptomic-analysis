@@ -16,13 +16,13 @@ The adjacent non-lesional skin samples come from patients with psoriasis. They a
 
 ## **Analysis Workflow**
 
-I performed the analysis in R. I used a Jupyter Notebook with an R kernal. The notebook ran in CoCalc environment. `The` workflow included the following steps:
+I performed the analysis in R. I used a Jupyter Notebook with an R kernal. The notebook ran in CoCalc environment. The workflow included the following steps:
 
 1. Data processing: I import raw gene-level read counts. I then construct the count matrix. I also organize the sample metadata.
-2. Quality control: I examine library sizes. I check normalized expression distributions. I assess sample correlations and also run principle component analysis. 
-3. Differential Expression Analysis: I use DESeq2 for this step. The model uses a paired design(~ patient_id + condition). The model compares lesional skin with adjacent non-lesional skin.
-4. Visualization: I generate PCA plots. I also generate volcano plots. The plots show sample patterns and differentially expressed genes.
-5. Functional enrichment: I use Gene Ontology Biological Process enrichment analysis. The analysis uses clusterProfiler. The analysis identifies biological processes that associate with upregulated genes. The analysis also identifies biological processes that associate with downregulated genes.
+2. Quality control: I examine library sizes. I check normalized expression distributions. I assess sample correlations and also run principle component analysis(PCA). 
+3. Differential expression analysis: I use DESeq2 for this step. The model uses a paired design(~ patient_id + condition). The model compares lesional skin with adjacent non-lesional skin.
+4. Visualization: I generate PCA plots and volcano plots. The plots show sample patterns and differentially expressed genes.
+5. Functional enrichment: I use Gene Ontology(GO) Biological Process enrichment analysis. The analysis uses clusterProfiler. The analysis identifies biological processes that associate with upregulated genes. The analysis also identifies biological processes that associate with downregulated genes.
 
 I applied a clear significance rule. Genes with an adjusted p-value below 0.05 counted as statistically significant in the differential expression analysis.
 
@@ -45,6 +45,7 @@ P00_Final_Project/
 ├── Data_processing.ipynb
 ├── README.md
 ├── .gitignore
+├── Final_writeup.pdf
 └── results/
     ├── psoriasis_gene_count_matrix.tsv
     ├── gene_annotation.tsv
